@@ -3,12 +3,14 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+ 
+                 
+            Text("The Abyss").frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading).bold().font(.largeTitle)
+                .padding()
+            
+            Button("Add to playlist") {}.buttonStyle(.borderedProminent)
         }
-        .padding()
+        
     }
 }
 
