@@ -11,8 +11,21 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "Music", "target-membership": [ "Music" ] },
     {
+      "kind": "folder",
+      "path": "Music",
+      "target-membership": [
+        "Music",
+      ],
+      "membership-exceptions": [
+        {
+          "target": "Music",
+          "exclusions": [
+            "Info.plist",
+          ],
+        },
+      ],
+    }, {
       "kind": "group",
       "name": "Products",
       "children": [
@@ -54,6 +67,7 @@
         "ENABLE_RESOURCE_ACCESS_USB": "NO",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Music/Info.plist",
         "INFOPLIST_KEY_NSCameraUsageDescription": "Allow Camera access to take photos",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]": "YES",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]": "YES",
@@ -159,6 +173,6 @@
     "WATCHOS_DEPLOYMENT_TARGET": "27.3",
     "XROS_DEPLOYMENT_TARGET": "27.3",
   },
-  "last-upgrade": "27.0",
+  "last-upgrade": "27.3",
   "last-swift-update": "27.0",
 }
